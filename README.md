@@ -43,7 +43,7 @@ I enjoy turning ideas into real-world applications using modern web technologies
 ### ⚙️ Backend & Database
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,java&theme=dark" alt="Backend and Database Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,java&theme=dark" alt="Backend and Database Technologies" />
   <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white" alt="Better Auth" />
 </p>
 
