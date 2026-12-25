@@ -1,117 +1,86 @@
-# 👋 Hey, I'm Maaz Ali!
-
-<h1 align="center">Maaz Ali</h1>
-
-<h3 align="center">🎓 Computer Science Student | 💻 Full-Stack Web Developer</h3>
+<h1 align="center">Hi 👋, I'm Maaz Ali</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full-Stack+Web+Developer;Next.js+%7C+React+%7C+TypeScript;Always+Learning+%26+Building" alt="Typing SVG" />
+  <b>Full-Stack Web Developer · Computer Science Student at the University of Swabi, Pakistan</b>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=me-maazali&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/me-maazali?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Next.js+%7C+React+%7C+TypeScript;Always+Learning+and+Building" alt="Full-Stack Web Developer working with Next.js, React and TypeScript" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/me-maazali"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/me-maazali?tab=repositories"><img src="https://img.shields.io/badge/GitHub-View_my_work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-Hello! I'm **Maaz Ali**, a Computer Science student at the **University of Swabi**, Pakistan.
+I build modern, responsive web applications and enjoy turning ideas into working products. My current focus is full-stack development, including databases, authentication and backend design.
 
-I'm passionate about software development and building modern, responsive, and scalable web applications.
-
-I enjoy turning ideas into real-world applications using modern web technologies. I'm continuously learning, improving my programming skills, and exploring new tools to become a better developer.
-
-- 🎓 Studying Computer Science at the University of Swabi.
-- 💻 Interested in Full-Stack Web Development.
-- ⚡ Working with Next.js, React, TypeScript, and PostgreSQL.
-- 🗄️ Interested in databases, authentication, and backend development.
-- 🌱 Always learning and exploring new technologies.
-- 🎯 Goal: Become a skilled software engineer and build impactful applications.
+- 🔭 **Working with:** Next.js, React, TypeScript and PostgreSQL
+- 🌱 **Focused on:** Backend development and scalable application design
+- 🎯 **Goal:** To become a skilled software engineer who builds impactful products
 
 ---
 
-## 🧑‍💻 My Tech Stack
+## 🛠️ Tech Stack
 
-### 🎨 Frontend Development
+**Frontend**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&theme=dark" alt="Frontend Technologies" />
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&theme=dark" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS" />
 </p>
 
-### ⚙️ Backend & Database
+**Backend and Database**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,java&theme=dark" alt="Backend and Database Technologies" />
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,java&theme=dark" alt="Node.js, PostgreSQL, Prisma, Java" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white" alt="Better Auth" />
 </p>
 
-### 🔧 Tools & Version Control
+**Tools**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" />
+</p>
+
+## 🔥 My Coding Streak
+
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=me-maazali&theme=tokyonight&hide_border=true&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="Maaz Ali's GitHub contribution streak" />
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+<!--
+## 📌 Featured Projects
+Remove these comment markers after filling in real projects.
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=me-maazali&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Maaz's GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=me-maazali&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=me-maazali&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=me-maazali&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-</p>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Project name](repository-link) | One-line description | Next.js, PostgreSQL |
+-->
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/me-maazali">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/share/1KsaK47Yvp/">
-    <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/me.maazali">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com/@me.maazali">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://www.tiktok.com/@me.maazali">
-    <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
+  <a href="https://www.linkedin.com/in/me-maazali"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="48" height="48" alt="LinkedIn" title="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.facebook.com/share/1KsaK47Yvp/"><img src="https://img.icons8.com/fluency/96/facebook-new.png" width="48" height="48" alt="Facebook" title="Facebook" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/me.maazali"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="48" height="48" alt="Instagram" title="Instagram" /></a>
+  &nbsp;&nbsp;
+  <a href="https://youtube.com/@me.maazali"><img src="https://img.icons8.com/fluency/96/youtube-play.png" width="48" height="48" alt="YouTube" title="YouTube" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@me.maazali"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="48" height="48" alt="TikTok" title="TikTok" /></a>
 </p>
 
----
+<p align="center"><sub>Icons by <a href="https://icons8.com">Icons8</a></sub></p>
 
-## 💭 Developer Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote" />
-</p>
-
----
-
-<p align="center">
-  <b>✨ Thanks for visiting my GitHub profile!</b>
-  <br/>
-  <i>Keep Learning • Keep Building • Keep Growing 🚀</i>
-</p>
-
-<p align="center">
-  ⭐ Feel free to explore my repositories and connect with me!
-</p>
+<p align="center"><i>Keep learning · Keep building · Keep growing 🚀</i></p>
