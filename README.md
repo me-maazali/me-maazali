@@ -75,9 +75,9 @@ Remove these comment markers after filling in real projects.
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/me.maazali"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="48" height="48" alt="Instagram" title="Instagram" /></a>
   &nbsp;&nbsp;
-  <a href="https://youtube.com"><img src="https://icons8.com" width="48" height="48" alt="YouTube" title="YouTube" /></a>
+  <a href="https://youtube.com"><img src="https://icons8.com/fluency/96/youtube-play.png" width="48" height="48" alt="YouTube" title="YouTube" /></a>
   &nbsp;&nbsp;
-  <a href="https://x.com"><img src="https://icons8.com" width="48" height="48" alt="X" title="X" /></a>
+  <a href="https://x.com"><img src="https://icons8.com/fluency/96/twitterx--v1.png" width="48" height="48" alt="X" title="X" /></a>
   &nbsp;&nbsp;
   <a href="https://www.tiktok.com/@me.maazali"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="48" height="48" alt="TikTok" title="TikTok" /></a>
 </p>
