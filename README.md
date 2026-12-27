@@ -66,7 +66,6 @@ Remove these comment markers after filling in real projects.
 -->
 
 ---
-
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -78,12 +77,12 @@ Remove these comment markers after filling in real projects.
   &nbsp;&nbsp;
   <a href="https://youtube.com"><img src="https://icons8.com" width="48" height="48" alt="YouTube" title="YouTube" /></a>
   &nbsp;&nbsp;
-<a href="https://x.com"><img src="https://icons8.com" width="48" height="48" alt="X" title="X" /></a>
+  <a href="https://x.com"><img src="https://icons8.com" width="48" height="48" alt="X" title="X" /></a>
   &nbsp;&nbsp;
-
   <a href="https://www.tiktok.com/@me.maazali"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="48" height="48" alt="TikTok" title="TikTok" /></a>
 </p>
 
 <p align="center"><sub>Icons by <a href="https://icons8.com">Icons8</a></sub></p>
+
 
 <p align="center"><i>Keep learning · Keep building · Keep growing 🚀</i></p>
